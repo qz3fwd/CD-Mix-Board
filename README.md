@@ -8,6 +8,10 @@ Note: The version of this at A1K forums I believe has a mistake which swaps L & 
 
 ![CD Mix Board for Picasso IV Replica](https://github.com/qz3fwd/CD-Mix-Board/blob/main/Pictures/Concierto%20CD%20Mix%20Board_step.png)
 
+## Related Projects
+- https://github.com/MastaTabs/PIVCDMix
+
+
 ## License
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
